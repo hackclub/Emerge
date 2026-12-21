@@ -17,14 +17,6 @@ node_modules/
 !.env.example
 !.env.test
 
-# Coolify
-token_gen
-
-
 # Vite
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
-
-# Coolify-mounted volumes
-/data/coolify/applications/canvas.json
-/data/coolify/applications/lskskgs0kcsskgsgkcoo00g4/token_store.json

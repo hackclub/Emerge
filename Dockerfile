@@ -1,23 +1,11 @@
-# Use the official Node.js 18 Alpine image
-FROM node:18-alpine
-
-# Set working directory
+FROM dhi.io/bun:1-dev AS build
 WORKDIR /app
-
-# Copy dependency manifests
-COPY package*.json ./
-
-# Install dependencies
-RUN npm ci
-
-# Copy the application source
+COPY package.json bun.lock bunfig.toml ./
+RUN bun install --frozen-lockfile
 COPY . .
+RUN bun run build
 
-# Build the production app
-RUN npm run build
-
-# Expose the app's port (Traefik expects this)
-EXPOSE 3000
-
-# Run the built Node server
-CMD ["node", "build"]
+FROM dhi.io/nginx:1
+COPY --from=build /app/build /usr/share/nginx/html
+COPY nginx.conf /etc/nginx/conf.d/default.conf
+EXPOSE 8080

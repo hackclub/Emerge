@@ -1,38 +1,16 @@
-# sv
+# Emerge
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
-
-## Creating a project
-
-If you're seeing this, you've probably already done this step. Congrats!
-
-```sh
-# create a new project in the current directory
-npx sv create
-
-# create a new project in my-app
-npx sv create my-app
-```
+The Hack Club Emerge YSWS site: build an emergent behaviour, ship it, and get pixels on the shared canvas. The event is over, so the canvas is frozen as `static/canvas.svg`.
 
 ## Developing
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
 ```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
+bun install
+bun run dev
 ```
 
-## Building
+`bun run lint`, `bun run format` and `bun run check` run oxlint, oxfmt and svelte-check.
 
-To create a production version of your app:
+## Deploying
 
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+It builds to a static site with `@sveltejs/adapter-static`. The `Dockerfile` serves it from `dhi.io/nginx:1` on port 8080.
