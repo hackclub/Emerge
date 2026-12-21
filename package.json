@@ -8,7 +8,7 @@
 		"build": "vite build",
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
-		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.check.json",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"lint": "oxlint --type-aware --deny-warnings",
 		"format": "oxfmt",
 		"format:check": "oxfmt --check"
@@ -16,7 +16,6 @@
 	"devDependencies": {
 		"@sveltejs/adapter-static": "^4.0.1",
 		"@sveltejs/kit": "^3.5.3",
-		"@sveltejs/ts-content-mapper": "^0.2.1",
 		"@sveltejs/vite-plugin-svelte": "^7.4.0",
 		"@tailwindcss/vite": "^4.3.5",
 		"oxfmt": "^0.84.0",
@@ -25,7 +24,7 @@
 		"svelte": "^5.63.0",
 		"svelte-check": "^4.8.1",
 		"tailwindcss": "^4.3.5",
-		"typescript": "^7.1.2",
+		"typescript": "^6",
 		"vite": "^8.4.5"
 	}
 }
