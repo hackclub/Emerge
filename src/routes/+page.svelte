@@ -110,7 +110,12 @@
 >
 	<!-- Boids -->
 	{#each boids as boid (boid)}
-		{#if boid.x > 6 && boid.x < window.innerWidth - 6 && boid.y > 10 && boid.y < window.innerHeight - 10}
+		{#if
+			boid.x > 6 &&
+			boid.x < window.innerWidth - 6 &&
+			boid.y > 10 &&
+			boid.y < window.innerHeight - 10
+		}
 			<div
 				class="boid"
 				style="transform: translate({boid.x}px, {boid.y}px) rotate({Math.atan2(
@@ -128,7 +133,11 @@
 <div id="fadeBW"></div>
 <div id="description">
 	<br /><br /><br />
-	<div id="h1"><h1><u><b>Emerge YSWS:</b></u></h1></div>
+	<div id="h1">
+		<h1>
+			<u><b>Emerge YSWS:</b></u>
+		</h1>
+	</div>
 	<p>
 		The universe is big, beautiful, and <i>probably</i> not simulated, but if anything makes me
 		doubt that, its <b>emergent behaviours.</b><br />Emergent behaviours are systems defined by
@@ -141,17 +150,15 @@
 		behaviour of flocking birds using only 3 simple rules.
 		<br />
 		<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Seperation: Boids steer away from neighbouring Boids
-		that get too close
-		<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alignment: Boids try to match the speed and direction
-		of their neighbours
-		<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cohesion: Boids move toward the center of mass of
-		their neighbours
-		<br /><br /> from the formation of spots on animals to the language abilities of chatGPT,
-		hundreds of systems exhibit emergent behaviours. I've compiled a list of the best on the
+		that get too close <br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alignment: Boids try to match the
+		speed and direction of their neighbours <br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cohesion:
+		Boids move toward the center of mass of their neighbours <br /><br />
+		from the formation of spots on animals to the language abilities of chatGPT, hundreds of systems
+		exhibit emergent behaviours. I've compiled a list of the best on the
 		<a href="https://hackclub.slack.com/archives/C09900Q6873">slack channel</a>. If you ship an
 		emergent behaviour, you will get to place pixels (30 X hours tracked on hackatime) on the
-		canvas. As more projects are submitted an <i>"artwork"</i> will #EMERGE. At the end of the event I'll
-		ship everyone the canvas in a poster!
+		canvas. As more projects are submitted an <i>"artwork"</i> will #EMERGE. At the end of the event
+		I'll ship everyone the canvas in a poster!
 	</p>
 </div>
 <div style="background-color: #cbe3f7; padding: 20px;">
@@ -172,11 +179,8 @@
 				<tr>
 					<td>Do I need to download anything?</td>
 					<td>
-						You will need to track your hours with Hackatime extension, see <a
-							href="https://hackatime.hackclub.com/my/wakatime_setup"
-						>
-							setup.
-						</a>
+						You will need to track your hours with Hackatime extension, see
+						<a href="https://hackatime.hackclub.com/my/wakatime_setup">setup.</a>
 					</td>
 				</tr>
 				<tr>
@@ -193,11 +197,8 @@
 				<tr>
 					<td>Can i get help?</td>
 					<td>
-						Yes, join the slack channel #emerge <a
-							href="https://hackclub.slack.com/archives/C09900Q6873"
-						>
-							here
-						</a>.
+						Yes, join the slack channel #emerge
+						<a href="https://hackclub.slack.com/archives/C09900Q6873">here</a>.
 					</td>
 				</tr>
 				<tr>
@@ -369,9 +370,7 @@
 </div>
 
 <div class="footer">
-	<p>
-		made with &lt;3 by <a href="https://hackclub.com">hack clubbers</a> (Euan R)
-	</p>
+	<p>made with &lt;3 by <a href="https://hackclub.com">hack clubbers</a> (Euan R)</p>
 </div>
 
 <style>
